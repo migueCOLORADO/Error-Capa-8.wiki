@@ -9,6 +9,7 @@ Este repositorio parte de una copia de Fear-Compresor (Parcial 2) como **base he
 ## Índice
 1. [Entregables según la rúbrica](1.-Entregables-segun-la-rubrica)
    1. [Estrategia en PDF](1.-Entregables-segun-la-rubrica#estrategia-en-pdf)
+   2. [Evidencia de entrega](1.-Entregables-segun-la-rubrica#evidencia-de-entrega)
 2. [Parte I: Análisis conceptual y preguntas diagnósticas (30%)](2.-Parte-I-Analisis-conceptual)
    1. [Mapeo virtual y Page Faults](2.-Parte-I-Analisis-conceptual#1-mapeo-virtual-y-page-faults)
    2. [MAP_SHARED vs. MAP_PRIVATE](2.-Parte-I-Analisis-conceptual#2-map_shared-vs-map_private)
